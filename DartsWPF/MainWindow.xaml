@@ -7,6 +7,18 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
-
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        
+        <DataGrid x:Name="dataGrid" Grid.Column="1" SelectionChanged="kijeloles"/>
+        <StackPanel>
+            <Image x:Name="kep" Width="200"/>
+            <Label x:Name="nev" Content="Játékos neve" FontSize="20"/>
+            <Button Content="Új játékos" Click="Button_Click"/>
+            <Button Content="Játékos törlése" Click="Button_Click_1"/>
+            <Button Content="Játékos szerkesztése" Click="Button_Click_2"/>
+        </StackPanel>
     </Grid>
 </Window>
